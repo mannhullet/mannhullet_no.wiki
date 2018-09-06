@@ -20,7 +20,7 @@ Create a database by typing _CREATE DATABASE mannhullet_no_.\
 Create a user for this database by typing _GRANT ALL PRIVILEGES ON mannhullet_no TO '[username]'@'localhost' IDENTIFIED BY '[password]';_ Ask someone else in the group for the password and username we use. [Alternative instructions](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line)
 
 ### Get a mysql dump from the live database
-Get log in information to one.com from Websjef. Once logged in, go to PHP & Database, and select the DB _mannhullet_no_main_.(Alternatively get someone else to dump their database, by using [these instructions]( https://stackoverflow.com/questions/6716650/mysql-dump-to-directory) - you have to be administrator to do this )\
+Get log in information to one.com from Websjef. Once logged in, go to PHP & Database, and select the DB _mannhullet_no_main_. Alternatively get someone else to dump their database, by using [these instructions]( https://stackoverflow.com/questions/6716650/mysql-dump-to-directory). You have to run the cmd/terminal as an administrator to do this.\
 You're now in phpMyAdmin. Export all tables as SQL. Store it in a folder you can find.\
 In mysql, type _use mannhullet_no;_ and then _source [your/path/dump.sql];_
 
