@@ -14,13 +14,16 @@ Go to the folder you want to save the project in with terminal/Git shell (window
 `git clone https://github.com/mannhullet/mannhullet_no.git`
 
 ## Create database
-### Get a mysql dump from the live database
-Get log in information to one.com from Websjef. Once logged in, go to PHP & Database, and select the DB _mannhullet_no_main_.\
-You're now in phpMyAdmin. Export all tables as SQL. Now, the next step is to dump these tables in the correct folder on your computer. ???CORRECT FYLL UT HERFRA (DUMP osv)??? This should be in the mysql\data\mannhullet_no folder in Wamp64 (Windows) or Mamp (MacOS).
+### Create database and user in mysql
+In the command line, navigate to the /bin-folder in mysql. Type _mysql.exe -u root -p_ and enter (there should be a blank password). You are now in mysql.\
+Create a database by typing _CREATE DATABASE mannhullet_no_.\
+Create a user for this database by typing _GRANT ALL PRIVILEGES ON mannhullet_no TO 'zend_local'@'localhost' IDENTIFIED BY 'hoppestokk';_ [Alternative instructions](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line)
 
-### Create a new mysql-user
-A new mysql-user is required. The first step is to log into mysql as the root user from the command prompt/terminal.\
-Follow [these](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line) instructions, and create a new user with username. Asks other members what the username and password should be.
+### Get a mysql dump from the live database
+Get log in information to one.com from Websjef. Once logged in, go to PHP & Database, and select the DB _mannhullet_no_main_.(Alternatively get someone else to dump their database, by using [these instructions]( https://stackoverflow.com/questions/6716650/mysql-dump-to-directory) )\
+You're now in phpMyAdmin. Export all tables as SQL. Store it in a folder you can find.\
+In mysql, type _use mannhullet_no;_ and then _source [your/path/dump.sql];_
+
 
 ## Edit config files
 Go to your apache folder (windows example: C:\wamp64\bin\apache\apache2.4.27\conf).\
