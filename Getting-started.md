@@ -15,8 +15,13 @@ Go to the folder you want to save the project in with terminal/Git shell (window
 
 ## Create database
 ### Create database and user in mysql
-In the command line, navigate to the /bin-folder in mysql. Type _mysql.exe -u root -p_ and enter (there should be a blank password). You are now in mysql.\
-Create a database by typing _CREATE DATABASE mannhullet_no_.\
+In the command line, navigate to the /bin-folder in mysql. \
+**WAMP**: C:\wamp64\bin\mysql\mysql[version]\bin \
+Default root password: '' (there should be a blank password). \
+**MAMP**: /Applications/MAMP/Library/bin/mysql \
+Default root password: `root` \
+Type _mysql.exe -u root -p_ and enter. You are now in mysql.\
+Create a database by typing _CREATE DATABASE mannhullet_no_;\
 Create a user for this database by typing _GRANT ALL PRIVILEGES ON mannhullet_no TO '[username]'@'localhost' IDENTIFIED BY '[password]';_ Ask someone else in the group for the password and username we use. [Alternative instructions](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line)
 
 ### Get a mysql dump from the live database
@@ -79,7 +84,7 @@ RewriteRule ^.*$ index.php [NC,L]
 ## Edit .ini files
 In application/configs, copy the content in _enviroment.ini.dist_ to a new .ini file (you have to create), and call it _environment.ini_.\
 P.S.! Make sure the new file is indeed a .ini file. We recommend making the new file in your text editor.\
-Connect the .ini file to the local database by adding information under [production]. Ash other members of Webgruppen to get the correct data.
+Connect the .ini file to the local database by adding information under [production]. Ask other members of Webgruppen to get the correct data.
 
 # Security
 ### .htaccess
